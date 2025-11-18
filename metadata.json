@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Metadata Analyzer",
+  "description": "An AI-powered tool to fetch, analyze, and display metadata for any YouTube video. Simply paste a video link to get insights on its title, description, statistics, tags, and more.",
+  "requestFramePermissions": []
+}
